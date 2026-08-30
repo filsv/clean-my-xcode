@@ -1,6 +1,8 @@
+
+
 # Clean My Xcode
 
-A simple bash script to clean Xcode cache files, SwiftUI Previews, DerivedData, iOS/macOS DeviceSupport, and Archives.
+A simple bash script to clean Xcode cache files, SwiftUI Previews, DerivedData, iOS/macOS/watchOS DeviceSupport, and Archives.
 
 ## Features
 
